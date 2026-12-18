@@ -1,0 +1,13 @@
+[project]
+name = "devcanvas"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "Django>=5.2,<7",
+    "openpyxl>=3.1,<4",
+    "pypdf>=6,<8",
+    "Pillow>=11",
+]
+
+[tool.vercel]
+entrypoint = "wsgi:application"

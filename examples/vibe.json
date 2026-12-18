@@ -1,0 +1,144 @@
+{
+  "id": "x6ryib3e2e",
+  "name": "Vibe Symposium",
+  "color": "#6246ed",
+  "banner": "VIBE 2027",
+  "kicker": "Periyar University \u2022 Tech symposium",
+  "pages": [
+    {
+      "title": "Event registration",
+      "id": "x0zj5rqnnw",
+      "fields": [
+        {
+          "id": "x53m2m6ws3",
+          "label": "Full name",
+          "key": "full_name",
+          "type": "text",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "Enter your name",
+          "options": [],
+          "target": ""
+        },
+        {
+          "id": "xz76z856hr",
+          "label": "Email address",
+          "key": "email_address",
+          "type": "email",
+          "required": true,
+          "unique": true,
+          "full": false,
+          "placeholder": "you@example.com",
+          "options": [],
+          "target": ""
+        },
+        {
+          "id": "xpdaacfuj6",
+          "label": "College",
+          "key": "college",
+          "type": "text",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "College name",
+          "options": [],
+          "target": ""
+        },
+        {
+          "id": "xijn7lrwpd",
+          "label": "Department",
+          "key": "department",
+          "type": "select",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "Select department",
+          "options": [
+            "MCA",
+            "BCA",
+            "Computer Science",
+            "Other"
+          ],
+          "target": ""
+        },
+        {
+          "id": "xwcu4ncedv",
+          "label": "Event",
+          "key": "event",
+          "type": "select",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "Choose an event",
+          "options": [
+            "Paper presentation",
+            "Code sprint",
+            "Quiz"
+          ],
+          "target": ""
+        },
+        {
+          "id": "xbq2zveg0p",
+          "label": "Team size",
+          "key": "team_size",
+          "type": "number",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "1 to 4",
+          "options": [],
+          "target": "",
+          "integer": true
+        }
+      ],
+      "rules": [
+        {
+          "field": "xbq2zveg0p",
+          "op": "<",
+          "value": "1",
+          "message": "Team size must be between 1 and 4."
+        },
+        {
+          "field": "xbq2zveg0p",
+          "op": ">",
+          "value": "4",
+          "message": "Team size must be between 1 and 4."
+        }
+      ],
+      "submit": "Register now"
+    },
+    {
+      "title": "Feedback",
+      "id": "xz9csmwbvw",
+      "fields": [
+        {
+          "id": "xklgfqoboi",
+          "label": "Email",
+          "key": "email",
+          "type": "email",
+          "required": true,
+          "unique": false,
+          "full": false,
+          "placeholder": "",
+          "options": [],
+          "target": ""
+        },
+        {
+          "id": "xwiaurk7sn",
+          "label": "Comments",
+          "key": "comments",
+          "type": "textarea",
+          "required": true,
+          "unique": false,
+          "full": true,
+          "placeholder": "",
+          "options": [],
+          "target": ""
+        }
+      ],
+      "rules": [],
+      "submit": "Save record"
+    }
+  ]
+}
